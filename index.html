@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Tech Billionaire - Movie Pitch</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        .poster {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        .cast-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .cast-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+        .accent-line {
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+</head>
+<body class="py-8 px-4">
+    <div class="max-w-7xl mx-auto">
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <h1 class="text-5xl font-bold text-gray-900 mb-2">THE TECH BILLIONAIRE</h1>
+            <div class="h-1 w-32 accent-line mx-auto rounded-full mb-4"></div>
+            <p class="text-lg text-gray-600">A Global Cinematic Experience</p>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+            <!-- Poster Section -->
+            <div class="lg:col-span-1">
+                <div class="poster rounded-lg overflow-hidden">
+                    <div class="aspect-square flex items-center justify-center p-8">
+                        <div class="text-center">
+                            <div class="text-6xl font-black text-white mb-4">$</div>
+                            <h2 class="text-3xl font-bold text-white mb-2">THE TECH</h2>
+                            <h2 class="text-3xl font-bold text-white mb-6">BILLIONAIRE</h2>
+                            <p class="text-white text-sm opacity-90">Power. Ambition. Innovation.</p>
+                            <div class="mt-8 pt-8 border-t border-white border-opacity-30">
+                                <p class="text-white text-xs opacity-75">Coming Soon</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plot & Details -->
+            <div class="lg:col-span-2">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Story</h2>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Plot</h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            From a garage startup to a $500 billion empire, meet Alex Chen—a visionary tech billionaire who revolutionized the digital world. But power comes with a price. When a rival threatens to expose his secrets and destroy everything he built, Alex must navigate a treacherous web of corporate warfare, personal betrayal, and moral dilemmas.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed">
+                            As alliances crumble and loyalties are tested, Alex races against time to protect his legacy while discovering that the greatest innovation lies not in technology, but in redemption. In a battle where billions are at stake and lives hang in the balance, who will emerge victorious?
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-4 text-sm">
+                        <div class="border-l-4 border-blue-600 pl-4">
+                            <p class="text-gray-600 font-semibold">Genre</p>
+                            <p class="text-gray-900 font-bold">Drama/Thriller</p>
+                        </div>
+                        <div class="border-l-4 border-blue-600 pl-4">
+                            <p class="text-gray-600 font-semibold">Runtime</p>
+                            <p class="text-gray-900 font-bold">142 Minutes</p>
+                        </div>
+                        <div class="border-l-4 border-blue-600 pl-4">
+                            <p class="text-gray-600 font-semibold">Rating</p>
+                            <p class="text-gray-900 font-bold">PG-13</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cast Section -->
+        <div class="mb-12">
+            <h2 class="text-4xl font-bold text-gray-900 mb-2 text-center">Ensemble Cast</h2>
+            <div class="h-1 w-32 accent-line mx-auto rounded-full mb-12"></div>
+
+            <!-- Hollywood -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                    <span class="text-yellow-500 text-3xl mr-3">🎬</span>
+                    Hollywood
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">🎭</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Timothée Chalamet</h4>
+                            <p class="text-blue-600 font-semibold mb-3">Alex Chen (Lead)</p>
+                            <p class="text-gray-600 text-sm">The ambitious tech visionary at the heart of the empire.</p>
+                        </div>
+                    </div>
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">👩</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Zendaya</h4>
+                            <p class="text-blue-600 font-semibold mb-3">Maya Torres (Co-Lead)</p>
+                            <p class="text-gray-600 text-sm">A brilliant rival CEO challenging Alex's dominance.</p>
+                        </div>
+                    </div>
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-slate-400 to-slate-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">👨</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Oscar Isaac</h4>
+                            <p class="text-blue-600 font-semibold mb-3">Victor Dane (Antagonist)</p>
+                            <p class="text-gray-600 text-sm">The ruthless rival seeking vengeance and control.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bollywood -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                    <span class="text-orange-500 text-3xl mr-3">🎞️</span>
+                    Bollywood
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-pink-400 to-rose-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">⭐</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Ranveer Singh</h4>
+                            <p class="text-blue-600 font-semibold mb-3">Dev Kapoor (Supporting)</p>
+                            <p class="text-gray-600 text-sm">A charismatic business strategist and Alex's oldest friend.</p>
+                        </div>
+                    </div>
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">✨</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Deepika Padukone</h4>
+                            <p class="text-blue-600 font-semibold mb-3">Priya Sharma (Supporting)</p>
+                            <p class="text-gray-600 text-sm">An investigative journalist uncovering dark secrets.</p>
+                        </div>
+                    </div>
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-red-400 to-red-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">🎬</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Akshay Kumar</h4>
+                            <p class="text-blue-600 font-semibold mb-3">Vikram Singh (Supporting)</p>
+                            <p class="text-gray-600 text-sm">A powerful government official entangled in the conflict.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nollywood -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                    <span class="text-red-500 text-3xl mr-3">🎥</span>
+                    Nollywood
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">🌟</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Idris Elba</h4>
+                            <p class="text-blue-600 font-semibold mb-3">James Okonkwo (Supporting)</p>
+                            <p class="text-gray-600 text-sm">A shrewd venture capitalist with connections worldwide.</p>
+                        </div>
+                    </div>
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-teal-400 to-teal-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">👑</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Lupita Nyong'o</h4>
+                            <p class="text-blue-600 font-semibold mb-3">Amara Okafor (Supporting)</p>
+                            <p class="text-gray-600 text-sm">A powerful tech executive defending her vision.</p>
+                        </div>
+                    </div>
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-indigo-400 to-indigo-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">💎</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Chiwetel Ejiofor</h4>
+                            <p class="text-blue-600 font-semibold mb-3">Marcus Adeyemi (Supporting)</p>
+                            <p class="text-gray-600 text-sm">A morally complex board member caught between sides.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Korean Cinema -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                    <span class="text-blue-500 text-3xl mr-3">🎪</span>
+                    Korean Cinema
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-cyan-400 to-cyan-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">🌸</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Lee Min-ho</h4>
+                            <p class="text-blue-600 font-semibold mb-3">Kai Park (Supporting)</p>
+                            <p class="text-gray-600 text-sm">A brilliant hacker and insider within the corporation.</p>
+                        </div>
+                    </div>
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-violet-400 to-violet-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">💫</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Lee Young-ae</h4>
+                            <p class="text-blue-600 font-semibold mb-3">Dr. Min-jun Lee (Supporting)</p>
+                            <p class="text-gray-600 text-sm">A brilliant scientist pioneering breakthrough technology.</p>
+                        </div>
+                    </div>
+                    <div class="cast-card bg-white rounded-lg shadow-lg overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-fuchsia-400 to-fuchsia-600 flex items-center justify-center">
+                            <span class="text-white text-5xl">🎭</span>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-1">Song Joong-ki</h4>
+                            <p class="text-blue-600 font-semibold mb-3">In-ho Kang (Supporting)</p>
+                            <p class="text-gray-600 text-sm">A charismatic media mogul with hidden agendas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="bg-white rounded-lg shadow-lg p-8 text-center">
+            <p class="text-gray-600 mb-2">A Global Production</p>
+            <p class="text-gray-900 font-bold text-lg">Uniting Hollywood, Bollywood, Nollywood & Korean Cinema</p>
+        </div>
+    </div>
+</body>
+</html>
